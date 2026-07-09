@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container" style="max-width: 500px; margin: 3rem auto;">
+    <div class="card p-4 shadow-sm">
+        <h2 class="text-center mb-4">הרשמה למערכת</h2>
+        <form method="POST" novalidate>
+            {% csrf_token %}
+
+            <!-- שם משתמש -->
+            <div class="form-group mb-3">
+                <label for="id_username">שם משתמש:</label>
+                <input type="text"
+                       name="username"
+                       id="id_username"
+                       value="{{ form.username.value|default_if_none:'' }}"
+                       class="form-control"
+                       required
+                       autocomplete="username">
+                {% if form.username.errors %}
+                    <div class="text-danger mt-1">
+                        {{ form.username.errors.0 }}
+                    </div>
+                {% endif %}
+            </div>
+
+            <!-- סיסמה -->
+            <div class="form-group mb-4">
+                <label for="id_password">סיסמה:</label>
+                <input type="password"
+                       name="password"
+                       id="id_password"
+                       class="form-control"
+                       required
+                       autocomplete="new-password">
+                {% if form.password.errors %}
+                    <div class="text-danger mt-1">
+                        {{ form.password.errors.0 }}
+                    </div>
+                {% endif %}
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                הרשם והמשך לבחירת תפקיד
+            </button>
+        </form>
+    </div>
+</div>
+{% endblock %}
