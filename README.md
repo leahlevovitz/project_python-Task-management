@@ -168,7 +168,3 @@ project_python-Task-management/
 - Implement user permissions system
 - Add REST API endpoints
 
-
-## 💡 What I learned
-- Modeling the relations between users, profiles, teams and tasks in Django models first made the views and permissions much simpler to write.
-- Django's built-in auth and admin panel cover a lot of what I would otherwise build by hand.
