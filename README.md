@@ -41,7 +41,7 @@ This is a web application built with Django that allows teams to create, manage,
 ## Project Structure
 
 ```
-project_pyton-Task-management/
+project_python-Task-management/
 ├── manage.py                 # Django management script
 ├── db.sqlite3               # SQLite database
 ├── myproject/               # Project configuration
@@ -82,7 +82,7 @@ project_pyton-Task-management/
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd project_pyton-Task-management
+   cd project_python-Task-management
    ```
 
 2. **Create a virtual environment**
@@ -168,10 +168,7 @@ project_pyton-Task-management/
 - Implement user permissions system
 - Add REST API endpoints
 
-## License
 
-This project is open source and available under the MIT License.
-
-## Support
-
-For issues or questions, please contact the development team or create an issue in the repository.
+## 💡 What I learned
+- Modeling the relations between users, profiles, teams and tasks in Django models first made the views and permissions much simpler to write.
+- Django's built-in auth and admin panel cover a lot of what I would otherwise build by hand.
